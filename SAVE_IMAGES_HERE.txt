@@ -1,0 +1,31 @@
+📸 SAVE YOUR IMAGES HERE!
+
+Please save the images you provided to the 'images' folder with these exact names:
+
+1. 📦 PRODUCT IMAGE:
+   - Save as: images/chrono-nad-product.jpg
+   - The ChronoNAD+ bottle image you provided
+
+2. 🔵 BLUE LOGO (for navigation):
+   - Save as: images/cellstart-logo-blue.png
+   - The blue CellStart logo you provided
+
+3. ⚪ WHITE LOGO (for footer):
+   - Save as: images/cellstart-logo-white.png
+   - Create a white version of the CellStart logo for the dark footer
+   - OR save the blue logo as this name and the CSS will automatically make it white
+
+OPTIONAL TESTIMONIAL IMAGES:
+4. 👩 images/testimonial-sarah.jpg (professional headshot of a woman)
+5. 👨 images/testimonial-david.jpg (professional headshot of a man)
+
+IMPORTANT:
+- Make sure the file names match exactly (case-sensitive)
+- Recommended image sizes:
+  * Product: 500x600px or similar ratio
+  * Logos: 150x50px or maintain aspect ratio
+  * Testimonials: 60x60px (square)
+
+After saving the images, refresh your browser to see them appear on the website!
+
+🎉 Your website will look amazing with the real CellStart branding!
